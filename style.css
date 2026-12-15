@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{font:17px/1.6 system-ui,sans-serif;margin:0;color:#1d2733;background:#fafaf7}
+header,footer{padding:1rem;background:#12344d;color:#fff;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+footer{display:block;font-size:.85rem}header a,footer a{color:#fff;margin-right:1rem}
+main{max-width:46rem;margin:auto;padding:1rem}img{max-width:100%;height:auto;border-radius:6px}
+figcaption,small{color:#667;font-size:.8rem}.teaser{font-size:1.15rem}.redaktion{background:#eef3f6;padding:.6rem;border-radius:6px;font-size:.9rem}
+.btn{display:inline-block;background:#c8412b;color:#fff;padding:.7rem 1.2rem;border-radius:6px;text-decoration:none;margin:.5rem 0}
+.btn.platzhalter{background:#999}.entwurf{background:#ffd54a;padding:.4rem;text-align:center;font-weight:bold}
+.karten{list-style:none;padding:0}.karten li{margin:.8rem 0;padding:1rem;background:#fff;border:1px solid #dde;border-radius:6px}
+.karten a{text-decoration:none;color:inherit}table{border-collapse:collapse;font-size:.8rem}td,th{border:1px solid #ccd;padding:.3rem}
+.affiliate{background:#fff3cd;padding:.4rem 1rem;font-size:.85rem;text-align:center}
