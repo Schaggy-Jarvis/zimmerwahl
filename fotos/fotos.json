@@ -1,0 +1,264 @@
+{
+ "rom": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Colosseum in Rome, Italy - April 2007.jpg",
+   "urheber": "Diliff",
+   "lizenz": "CC BY-SA 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+   "breite_original": 4827,
+   "hoehe_original": 2833,
+   "hochformat": false
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Colosseum of Rome, Italy.jpg",
+   "urheber": "Wilfredo Rodríguez (Wilfredor)",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg",
+   "breite_original": 8200,
+   "hoehe_original": 5162,
+   "hochformat": false
+  }
+ ],
+ "paris": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Eiffel Tower @ Seine @ Paris (25463344431).jpg",
+   "urheber": "Guilhem Vellut",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_@_Seine_@_Paris_(25463344431).jpg",
+   "breite_original": 5472,
+   "hoehe_original": 3648,
+   "hochformat": false
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Eiffel Tower @ Seine @ Paris (27250588374).jpg",
+   "urheber": "Guilhem Vellut",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_@_Seine_@_Paris_(27250588374).jpg",
+   "breite_original": 5472,
+   "hoehe_original": 3648,
+   "hochformat": false
+  }
+ ],
+ "london": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Tower Bridge from Pool of London River Thames London England lighter.jpg",
+   "urheber": "Acabashi",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_Pool_of_London_River_Thames_London_England_lighter.jpg",
+   "breite_original": 4608,
+   "hoehe_original": 3456,
+   "hochformat": false
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Tower Bridge from west River Thames London England 01.jpg",
+   "urheber": "Acabashi",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_west_River_Thames_London_England_01.jpg",
+   "breite_original": 4608,
+   "hoehe_original": 2304,
+   "hochformat": false
+  }
+ ],
+ "berlin": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Berlin Brandenburger Tor 2025 01.jpg",
+   "urheber": "Ad Meskens",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburger_Tor_2025_01.jpg",
+   "breite_original": 3289,
+   "hoehe_original": 3422,
+   "hochformat": true
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Berlin (DE), Brandenburger Tor -- 2021 -- 8686.jpg",
+   "urheber": "Anil Öztas",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Berlin_(DE),_Brandenburger_Tor_--_2021_--_8686.jpg",
+   "breite_original": 3651,
+   "hoehe_original": 2738,
+   "hochformat": false
+  }
+ ],
+ "barcelona": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Barcelona-Eixample, Casa Batllo RI-51-0003815 IMG 3565 2026-08-30 09.09.jpg",
+   "urheber": "Michielverbeek",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Barcelona-Eixample,_Casa_Batllo_RI-51-0003815_IMG_3565_2026-08-30_09.09.jpg",
+   "breite_original": 3080,
+   "hoehe_original": 4824,
+   "hochformat": true
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Sagrada Familie Spanien.jpg",
+   "urheber": "Dulle1846",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Sagrada_Familie_Spanien.jpg",
+   "breite_original": 3024,
+   "hoehe_original": 4032,
+   "hochformat": true
+  }
+ ],
+ "wien": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Wien - Stephansdom (1).JPG",
+   "urheber": "C.Stadler/Bwag",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+   "breite_original": 2625,
+   "hoehe_original": 3937,
+   "hochformat": true
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Wien - Schloss Schönbrunn.JPG",
+   "urheber": "C.Stadler/Bwag",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+   "breite_original": 5650,
+   "hoehe_original": 3860,
+   "hochformat": false
+  }
+ ],
+ "lissabon": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Alfama, Lisboa - 2010-09-09.jpg",
+   "urheber": "dirk.olbertz",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisboa_-_2010-09-09.jpg",
+   "breite_original": 4368,
+   "hoehe_original": 2912,
+   "hochformat": false
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Alfama-CCBY.jpg",
+   "urheber": "Miguel Vieira",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Alfama-CCBY.jpg",
+   "breite_original": 2293,
+   "hoehe_original": 1024,
+   "hochformat": false
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Alfama 0001.jpg",
+   "urheber": "Dieglop",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Alfama_0001.jpg",
+   "breite_original": 5184,
+   "hoehe_original": 3456,
+   "hochformat": false
+  }
+ ],
+ "prag": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:1Staroměstská mostecká věž 20250818 182741.jpg",
+   "urheber": "VANOCE2022",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:1Starom%C4%9Bstsk%C3%A1_mosteck%C3%A1_v%C4%9B%C5%BE_20250818_182741.jpg",
+   "breite_original": 8160,
+   "hoehe_original": 6120,
+   "hochformat": false
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:1Staroměstská mostecká věž 20250818 182825.jpg",
+   "urheber": "VANOCE2022",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:1Starom%C4%9Bstsk%C3%A1_mosteck%C3%A1_v%C4%9B%C5%BE_20250818_182825.jpg",
+   "breite_original": 8160,
+   "hoehe_original": 6120,
+   "hochformat": false
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:1Staroměstská mostecká věž 20250818 183001.jpg",
+   "urheber": "VANOCE2022",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:1Starom%C4%9Bstsk%C3%A1_mosteck%C3%A1_v%C4%9B%C5%BE_20250818_183001.jpg",
+   "breite_original": 6120,
+   "hoehe_original": 8160,
+   "hochformat": true
+  }
+ ],
+ "florenz": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Brunelleschi's Dome, Florence Cathedral.jpg",
+   "urheber": "Thomas Roessler",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Brunelleschi%27s_Dome,_Florence_Cathedral.jpg",
+   "breite_original": 1282,
+   "hoehe_original": 1920,
+   "hochformat": true
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Ponte Vecchio from Ponte alle Grazie.jpg",
+   "urheber": "Ingo Mehling",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+   "breite_original": 6000,
+   "hoehe_original": 3340,
+   "hochformat": false
+  }
+ ],
+ "luzern": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Kapellbruecke.JPG",
+   "urheber": "Simon Koopmann",
+   "lizenz": "CC BY-SA 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Kapellbruecke.JPG",
+   "breite_original": 3008,
+   "hoehe_original": 2000,
+   "hochformat": false
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Chapel Bridge GFgf814.jpg",
+   "urheber": "Gillfoto",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Chapel_Bridge_GFgf814.jpg",
+   "breite_original": 3994,
+   "hoehe_original": 2974,
+   "hochformat": false
+  }
+ ]
+}
