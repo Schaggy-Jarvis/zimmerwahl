@@ -84,3 +84,7 @@ details.qa{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(15,42,6
 body{padding-bottom:4.5rem}
 
 *,*::before,*::after{font-family:Arial,Calibri,Helvetica,sans-serif}
+.quartier.mitfoto.band{display:block}
+.quartier.band .qimg{min-height:0}
+.quartier.band .qimg img{width:100%;height:auto;display:block;position:static}
+.quartier.band .qimg .qcr{position:static;display:block;background:#101c3d;color:#fff;padding:.35rem .6rem}
