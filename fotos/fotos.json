@@ -260,5 +260,225 @@
    "hoehe_original": 2974,
    "hochformat": false
   }
+ ],
+ "amsterdam": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Prinsengracht 2492.jpg",
+   "urheber": "C messier",
+   "commons_user": "C messier",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Prinsengracht_2492.jpg",
+   "breite_original": 4632,
+   "hoehe_original": 3464,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_amsterdam_stadt_1.jpg"
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Amsterdam, hoek Keizersgracht (met RM2341tm46) - Leidsegracht (met RM3358tm62) IMG 1031 2026-04-06 12.37.jpg",
+   "urheber": "Michielverbeek",
+   "commons_user": "Michielverbeek",
+   "lizenz": "CC BY 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Amsterdam,_hoek_Keizersgracht_(met_RM2341tm46)_-_Leidsegracht_(met_RM3358tm62)_IMG_1031_2026-04-06_12.37.jpg",
+   "breite_original": 4595,
+   "hoehe_original": 2928,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_amsterdam_stadt_2.jpg"
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Brug 44 and 46 Keizersgracht 3022.jpg",
+   "urheber": "C messier",
+   "commons_user": "C messier",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Brug_44_and_46_Keizersgracht_3022.jpg",
+   "breite_original": 4442,
+   "hoehe_original": 3284,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_amsterdam_stadt_3.jpg"
+  }
+ ],
+ "budapest": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:20190503 Hungarian Parliament Building 1814 2263 DxO.jpg",
+   "urheber": "Jakub Hałun",
+   "commons_user": "Jakubhal",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:20190503_Hungarian_Parliament_Building_1814_2263_DxO.jpg",
+   "breite_original": 4114,
+   "hoehe_original": 2735,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_budapest_stadt_1.jpg"
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Fisherman's Bastion 2014.jpg",
+   "urheber": "Perituss",
+   "commons_user": "Perituss",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Fisherman%27s_Bastion_2014.jpg",
+   "breite_original": 5184,
+   "hoehe_original": 3456,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_budapest_stadt_2.jpg"
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:2016-10-14 Hungary, Budapest DSC 0047 DxO.jpg",
+   "urheber": "Laurens R. Krol",
+   "commons_user": "Lrkrol",
+   "lizenz": "CC BY 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:2016-10-14_Hungary,_Budapest_DSC_0047_DxO.jpg",
+   "breite_original": 4118,
+   "hoehe_original": 2735,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_budapest_stadt_3.jpg"
+  }
+ ],
+ "madrid": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Plaza Mayor de Madrid - 01.jpg",
+   "urheber": "Carlos Delgado",
+   "commons_user": "Kadellar",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_-_01.jpg",
+   "breite_original": 3888,
+   "hoehe_original": 2916,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_madrid_stadt_1.jpg"
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Palacio Real, Madrid, España, 2014-12-27, DD 09.JPG",
+   "urheber": "Diego Delso",
+   "commons_user": "Poco a poco",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Palacio_Real,_Madrid,_Espa%C3%B1a,_2014-12-27,_DD_09.JPG",
+   "breite_original": 5321,
+   "hoehe_original": 3688,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_madrid_stadt_2.jpg"
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Palacio Real de Madrid - 13.jpg",
+   "urheber": "Carlos Delgado",
+   "commons_user": "Kadellar",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_-_13.jpg",
+   "breite_original": 3200,
+   "hoehe_original": 2133,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_madrid_stadt_3.jpg"
+  }
+ ],
+ "mailand": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Milano - Galleria Vittorio Emanuele II - 2023-09-16 21-58-09 001.jpg",
+   "urheber": "Terragio67",
+   "commons_user": "Terragio67",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Milano_-_Galleria_Vittorio_Emanuele_II_-_2023-09-16_21-58-09_001.jpg",
+   "breite_original": 5471,
+   "hoehe_original": 4022,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_mailand_stadt_1.jpg"
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Milano - Galleria Vittorio Emanuele II - dettagli - 2026-09-27 13-42-47 001.jpg",
+   "urheber": "Terragio67",
+   "commons_user": "Terragio67",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Milano_-_Galleria_Vittorio_Emanuele_II_-_dettagli_-_2026-09-27_13-42-47_001.jpg",
+   "breite_original": 6000,
+   "hoehe_original": 4000,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_mailand_stadt_2.jpg"
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Milano - Duomo di Milano - Monumento a Vittorio Emanuele II - Museo del Novecento - 2023-09-12 18-18-40 001.jpg",
+   "urheber": "Terragio67",
+   "commons_user": "Terragio67",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_Monumento_a_Vittorio_Emanuele_II_-_Museo_del_Novecento_-_2023-09-12_18-18-40_001.jpg",
+   "breite_original": 5545,
+   "hoehe_original": 3933,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_mailand_stadt_4.jpg"
+  }
+ ],
+ "venedig": [
+  {
+   "datei": "1.jpg",
+   "commons_titel": "File:Ponte di Rialto Venice 1.jpg",
+   "urheber": "kallerna",
+   "commons_user": "Kallerna",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg",
+   "breite_original": 5100,
+   "hoehe_original": 3385,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_venedig_stadt_1.jpg"
+  },
+  {
+   "datei": "2.jpg",
+   "commons_titel": "File:Basilica Santa Maria della Salute Venice 2.jpg",
+   "urheber": "kallerna",
+   "commons_user": "Kallerna",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Basilica_Santa_Maria_della_Salute_Venice_2.jpg",
+   "breite_original": 5000,
+   "hoehe_original": 3500,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_venedig_stadt_2-20261217T093119-3090.jpg"
+  },
+  {
+   "datei": "3.jpg",
+   "commons_titel": "File:Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg",
+   "urheber": "Martin Falbisoner",
+   "commons_user": "Martin Falbisoner",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "commons_seite": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+   "breite_original": 5387,
+   "hoehe_original": 2394,
+   "hochformat": false,
+   "abgerufen": "2026-12-17",
+   "orig": "2026-12-17_Reise_w2_venedig_stadt_3-20261217T093115-c27b.jpg"
+  }
  ]
 }
