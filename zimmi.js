@@ -1,0 +1,21 @@
+/* Zimmi Chat-Widget (Entwurf). Einbinden vor </body>: <script src="/zimmi.js" data-city="rom" data-endpoint="https://zimmi.<konto>.workers.dev"></script> */
+(function () {
+  var s = document.currentScript, city = s.dataset.city || "", EP = s.dataset.endpoint, hist = [], busy = false;
+  var css = "#zb{position:fixed;right:1.2rem;bottom:4.6rem;z-index:40}#zb .open{background:#c4513a;color:#fff;border:0;border-radius:999px;padding:.8rem 1.2rem;font-weight:700;cursor:pointer;font-size:1rem;box-shadow:0 8px 22px rgba(196,81,58,.5)}#zb .box{display:none;width:340px;max-width:92vw;background:#fff;border-radius:18px;box-shadow:0 16px 48px rgba(0,0,0,.28);overflow:hidden}#zb.on .box{display:block}#zb.on .open{display:none}#zb .hd{background:#101c3d;color:#fff;padding:.9rem 1rem;display:flex;justify-content:space-between}#zb .hd small{display:block;opacity:.8;font-size:.72rem}#zb .msgs{height:280px;overflow:auto;padding:1rem;background:#f6f1e9;font-size:.9rem}.zm{max-width:88%;padding:.55rem .8rem;border-radius:14px;margin-bottom:.6rem;white-space:pre-wrap}.zm.b{background:#fff}.zm.u{background:#101c3d;color:#fff;margin-left:auto}#zb .chips{padding:.5rem;display:flex;gap:.4rem;flex-wrap:wrap;border-top:1px solid #eee}#zb .chips span{background:#e8eef2;border-radius:999px;padding:.25rem .7rem;font-size:.78rem;cursor:pointer}#zb form{display:flex;border-top:1px solid #eee}#zb input{flex:1;border:0;padding:.7rem;font-size:.95rem;outline:0}#zb form button{border:0;background:#14b8a6;color:#fff;font-weight:700;padding:0 1rem;cursor:pointer}#zb .ft{font-size:.66rem;color:#6a7782;padding:.4rem .8rem;border-top:1px solid #eee}@media(max-width:760px){#zb{bottom:6.2rem}}";
+  var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  var d = document.createElement("div"); d.id = "zb";
+  d.innerHTML = '<button class="open" type="button">💬 Frag Zimmi</button><div class="box"><div class="hd"><div><b>Zimmi</b> · KI-Reiseassistent<small>Ich bin ein Computerprogramm, kein Mensch.</small></div><span style="cursor:pointer" id="zx">✕</span></div><div class="msgs" id="zm"><div class="zm b">Grüezi! Ich bin Zimmi, die KI dieser Seite. Frag mich zu Vierteln, Anreise und stillen Orten. Ich bin gut, aber nicht unfehlbar.</div></div><div class="chips"><span>Welches Viertel für Erstbesucher?</span><span>Was sind stille Orte?</span><span>Wann reist man am besten?</span></div><form id="zf"><input id="zi" maxlength="300" placeholder="Deine Frage …" autocomplete="off"><button>Senden</button></form><div class="ft">KI-Antworten können falsch sein und sind keine Beratung. Wir buchen nichts. Preise, Zeiten und Fahrpläne beim Anbieter prüfen. Bitte keine persönlichen Daten, Gesundheits- oder Buchungsdaten eingeben. <a href="/datenschutz/#chat-zimmi" target="_blank" rel="noopener">Datenschutz</a> · Built with Llama</div></div>';
+  document.body.appendChild(d);
+  var m = d.querySelector("#zm"), inp = d.querySelector("#zi");
+  function add(t, c) { var e = document.createElement("div"); e.className = "zm " + c; e.textContent = t; m.appendChild(e); m.scrollTop = 1e5; return e; }
+  function ask(q) {
+    if (busy || !q.trim()) return; busy = true; add(q, "u"); var w = add("Zimmi überlegt …", "b");
+    fetch(EP, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ message: q, city: city, history: hist }) })
+      .then(function (r) { return r.json(); }).then(function (j) { w.textContent = j.reply || "Dazu fällt Zimmi nichts ein."; hist.push({ role: "user", content: q }, { role: "assistant", content: w.textContent }); hist = hist.slice(-6); })
+      .catch(function () { w.textContent = "Zimmi ist gerade nicht erreichbar. Schau bitte direkt in die Abschnitte der Seite."; }).finally(function () { busy = false; });
+  }
+  d.querySelector(".open").onclick = function () { d.classList.add("on"); inp.focus(); };
+  d.querySelector("#zx").onclick = function () { d.classList.remove("on"); };
+  d.querySelector("#zf").onsubmit = function (e) { e.preventDefault(); var q = inp.value; inp.value = ""; ask(q); };
+  d.querySelectorAll(".chips span").forEach(function (c) { c.onclick = function () { ask(c.textContent); }; });
+})();
