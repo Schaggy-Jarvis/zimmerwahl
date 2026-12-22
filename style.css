@@ -100,3 +100,15 @@ body{padding-bottom:4.5rem}
 .actl{font-size:.92rem;line-height:1.9;margin-top:.6rem}.actl .inl{display:inline-block;padding:.1rem 0}
 .pk td,.pk th{white-space:nowrap;padding:.45rem .6rem;font-size:.9rem;border-bottom:1px solid #e3ddd0}@media(max-width:760px){.pk td,.pk th{font-size:.82rem;padding:.4rem .4rem}}
 @media(max-width:760px){.pk td,.pk th{font-size:.78rem;padding:.4rem .3rem}}
+
+/* w8 (22.12.): C1 Navigation einzeilig, schmaler Werbehinweis; C2 Sticky erst nach Scroll, Zimmi darüber; C3 */
+.sticky{position:fixed;left:0;right:0;bottom:0;transform:translateY(115%);transition:transform .25s ease;visibility:hidden}.sticky.show{transform:none;visibility:visible}
+footer{padding-bottom:5rem}
+#zb{bottom:1rem}.sticky.show~#zb,body:has(.sticky.show) #zb{bottom:5.2rem}
+@media(max-width:760px){
+.adv{font-size:.7rem;line-height:1.3;padding:.25rem .6rem}
+.nav nav{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:.2rem 1rem}.nav nav::-webkit-scrollbar{display:none}.nav nav a{margin-left:0;flex:0 0 auto}
+#zb .open{padding:.55rem .9rem;font-size:.85rem}
+#zb{display:none}body:has(.sticky.show) #zb{display:block;bottom:4.6rem}
+}
+.hero .in p .btn{margin:.3rem .6rem .3rem 0}@media(max-width:760px){.hero .in p .btn{display:block;margin:.6rem 0;text-align:center}}
