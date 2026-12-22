@@ -98,3 +98,5 @@ body{padding-bottom:4.5rem}
 .legalnote{background:#fff7e0;border-left:4px solid #e0a800;padding:.6rem .9rem;margin:1rem 0}
 @media(max-width:760px){.langsel{margin-left:.4rem}.langsel a{padding:.2rem .3rem}.nav{flex-wrap:wrap;gap:.4rem}}
 .actl{font-size:.92rem;line-height:1.9;margin-top:.6rem}.actl .inl{display:inline-block;padding:.1rem 0}
+.pk td,.pk th{white-space:nowrap;padding:.45rem .6rem;font-size:.9rem;border-bottom:1px solid #e3ddd0}@media(max-width:760px){.pk td,.pk th{font-size:.82rem;padding:.4rem .4rem}}
+@media(max-width:760px){.pk td,.pk th{font-size:.78rem;padding:.4rem .3rem}}
