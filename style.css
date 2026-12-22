@@ -118,3 +118,4 @@ footer{padding-bottom:5rem}
 
 .hk{white-space:nowrap}@media(min-width:761px) and (max-width:1400px){.nav .logo,.nav .langsel{flex:0 0 auto}.nav nav{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}.nav nav::-webkit-scrollbar{display:none}}
 @media(max-width:760px){.hotels{padding:.8rem}.btn.sm{white-space:normal;max-width:100%;box-sizing:border-box;padding:.5rem .8rem}.btn.sm .wb{font-size:.62rem;margin-left:.3rem;padding:.05rem .3rem}}
+.wrap table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
