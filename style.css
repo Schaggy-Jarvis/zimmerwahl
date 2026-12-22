@@ -112,3 +112,9 @@ footer{padding-bottom:5rem}
 #zb{display:none}body:has(.sticky.show) #zb{display:block;bottom:4.6rem}
 }
 .hero .in p .btn{margin:.3rem .6rem .3rem 0}@media(max-width:760px){.hero .in p .btn{display:block;margin:.6rem 0;text-align:center}}
+@media(min-width:761px) and (max-width:1400px){.nav{flex-wrap:nowrap;gap:.6rem;padding-left:1rem;padding-right:1rem}.nav nav{display:flex;flex-wrap:nowrap;white-space:nowrap;margin-left:auto}.nav nav a{margin-left:.8rem;font-size:.82rem;white-space:nowrap}.langsel a{padding:.2rem .3rem}}
+
+.hotels{margin:1rem 0;padding:1rem;background:#f6f1e9;border-radius:12px}.hotels h4{margin:0 0 .6rem}.hotels ul{list-style:none;margin:0;padding:0}.hotels li{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.6rem 0;border-top:1px solid #e3d9c8}.hotels li:first-child{border-top:0}.hotels small{display:block;color:#5b6773;margin-top:.15rem}.hs{margin-left:.4rem;color:#8a6d00;font-weight:700}.hk{margin-left:.5rem;font-size:.75rem;background:#fff;border:1px solid #e3d9c8;border-radius:999px;padding:.05rem .5rem}.btn.sm{padding:.45rem 1rem;font-size:.85rem;box-shadow:none;white-space:nowrap}.hn{font-size:.78rem;color:#5b6773;margin:.6rem 0 0}@media(max-width:760px){.hotels li{flex-direction:column;align-items:flex-start}}
+
+.hk{white-space:nowrap}@media(min-width:761px) and (max-width:1400px){.nav .logo,.nav .langsel{flex:0 0 auto}.nav nav{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}.nav nav::-webkit-scrollbar{display:none}}
+@media(max-width:760px){.hotels{padding:.8rem}.btn.sm{white-space:normal;max-width:100%;box-sizing:border-box;padding:.5rem .8rem}.btn.sm .wb{font-size:.62rem;margin-left:.3rem;padding:.05rem .3rem}}
