@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zimmerwahl//Brueckentage//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brückentage 2027
+BEGIN:VEVENT
+UID:brueckentag-20270326@zimmerwahl.ch
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Langes Wochenende: Ostern
+DESCRIPTION:1 Ferientag (Mo 29. März) oder keiner\, je nach Kanton und A
+ rbeitgeber. Ohne Gewähr. Ideen: https://zimmerwahl.ch/brueckentage-2027/
+URL:https://zimmerwahl.ch/brueckentage-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brueckentag-20270506@zimmerwahl.ch
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Langes Wochenende: Auffahrt
+DESCRIPTION:1 Ferientag (Fr 7. Mai). Ohne Gewähr. Ideen: https://zimmerw
+ ahl.ch/brueckentage-2027/
+URL:https://zimmerwahl.ch/brueckentage-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brueckentag-20270515@zimmerwahl.ch
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270518
+SUMMARY:Langes Wochenende: Pfingsten
+DESCRIPTION:1 Ferientag (Mo 17. Mai) oder keiner\, je nach Kanton und Arb
+ eitgeber. Ohne Gewähr. Ideen: https://zimmerwahl.ch/brueckentage-2027/
+URL:https://zimmerwahl.ch/brueckentage-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brueckentag-20270527@zimmerwahl.ch
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Langes Wochenende: Fronleichnam
+DESCRIPTION:1 Ferientag (Fr 28. Mai). Nur in einem Teil der Kantone frei\
+ , zum Beispiel in Luzern. Ohne Gewähr. Ideen: https://zimmerwahl.ch/brue
+ ckentage-2027/
+URL:https://zimmerwahl.ch/brueckentage-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brueckentag-20271030@zimmerwahl.ch
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271102
+SUMMARY:Langes Wochenende: Allerheiligen
+DESCRIPTION:Kein Ferientag. Nur in einem Teil der Kantone frei\, zum Beis
+ piel in Luzern. Ohne Gewähr. Ideen: https://zimmerwahl.ch/brueckentage-2
+ 027/
+URL:https://zimmerwahl.ch/brueckentage-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brueckentag-20271208@zimmerwahl.ch
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271213
+SUMMARY:Langes Wochenende: Mariä Empfängnis
+DESCRIPTION:2 Ferientage (Do 9. und Fr 10. Dezember). Nur in einem Teil d
+ er Kantone frei\, zum Beispiel in Luzern. Ohne Gewähr. Ideen: https://zi
+ mmerwahl.ch/brueckentage-2027/
+URL:https://zimmerwahl.ch/brueckentage-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
