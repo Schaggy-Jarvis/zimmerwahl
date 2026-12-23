@@ -119,3 +119,12 @@ footer{padding-bottom:5rem}
 .hk{white-space:nowrap}@media(min-width:761px) and (max-width:1400px){.nav .logo,.nav .langsel{flex:0 0 auto}.nav nav{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}.nav nav::-webkit-scrollbar{display:none}}
 @media(max-width:760px){.hotels{padding:.8rem}.btn.sm{white-space:normal;max-width:100%;box-sizing:border-box;padding:.5rem .8rem}.btn.sm .wb{font-size:.62rem;margin-left:.3rem;padding:.05rem .3rem}}
 .wrap table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+.bkp{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.bkp .btn{flex:0 1 auto}.endcta .btn+.btn{margin-left:.6rem}.sticky .btn+.btn{margin-left:.5rem}
+@media(max-width:760px){.bkp .btn{flex:1 1 100%;text-align:center}.endcta .btn+.btn{margin:.6rem 0 0}.endcta .btn{display:block;text-align:center}.sticky{flex-wrap:wrap;gap:.4rem}.sticky .btn{width:auto;flex:1 1 45%;font-size:.78rem;padding:.6rem .5rem}}
+
+.wb{font-size:.75rem;letter-spacing:0;text-transform:none;font-weight:600;padding:0 .3rem;margin-left:.4rem}
+.btn.sm .wb{font-size:.75rem}
+.bka{flex:1 1 100%;font-size:.78rem;color:#5a6672;margin-top:-.2rem}
+.bkp{gap:10px}
+@media(max-width:760px){.btn.sm .wb{font-size:.75rem;margin-left:.3rem;padding:0 .3rem}.bkp{gap:10px}.bkp .btn{flex:1 1 100%}.endcta .btn+.btn{margin:10px 0 0}}
