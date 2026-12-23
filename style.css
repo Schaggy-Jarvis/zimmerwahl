@@ -144,6 +144,6 @@ a:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
 u{text-decoration:none;font-weight:700}
 
 /* Christian 23.12.: Hinweis «Werbung» deutlich kleiner */
-.wb,.btn.sm .wb{font-size:.69rem!important;font-weight:600;letter-spacing:0;padding:0;border:0;border-radius:0;background:none;color:#5b6773;margin-left:.35rem}
+.wb,.btn.sm .wb{font-size:9px!important;font-weight:600;letter-spacing:0;padding:0;border:0;border-radius:0;background:none;color:#5b6773;margin-left:.35rem}
 .btn .wb,.btn.sm .wb{color:#fff}.endcta .btn .wb{color:var(--terra)}
 @media(max-width:760px){.hbt .btn{padding-left:.5rem;padding-right:.5rem}}
