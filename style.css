@@ -160,9 +160,13 @@ u{text-decoration:none;font-weight:700}
 
 /* anreise 24.12.2026 */
 .rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.2rem;align-items:stretch}
-.rk{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:1.3rem 1.4rem;border-top:5px solid var(--mist);display:flex;flex-direction:column;scroll-margin-top:6rem}
+.rk{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:1.3rem 1.4rem;border-top:5px solid var(--mist);display:flex;flex-direction:column;scroll-margin-top:9rem}
 .rk.bk{border-top-color:var(--gold)}.rk h3{margin:0 0 .4rem;font-size:1.25rem}.rk p{margin:0 0 .8rem;font-size:.95rem}
 .rk .ra{align-self:flex-start;background:var(--navy);color:#fff;border-radius:999px;font-size:.75rem;font-weight:700;padding:.2rem .8rem;margin-bottom:.7rem}
 
 .rg.r4{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}@media(min-width:1000px){.rg.r4{grid-template-columns:1fr 1fr}.rk.erl .rl{display:inline-block;margin-right:1.4rem}}.rk .rl{margin:0 0 .7rem}.rk .rn{margin:auto 0 0;font-size:.8rem;color:#4d5a65}
 .rlaw{font-size:.88rem;color:#4d5a65;margin:1.4rem 0 0;max-width:48rem}.rk.erl{margin-top:1.4rem;display:block}
+.sz{padding-top:1.4rem;padding-bottom:.4rem}.szt{margin:0 0 .6rem;font-weight:700;font-size:1.05rem;color:var(--navy)}.szg{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.szg a{display:flex;align-items:center;gap:.7rem;background:var(--navy);color:#fff;border-radius:14px;padding:.85rem 1rem;font-weight:700;text-decoration:none;box-shadow:var(--sh);min-width:0;line-height:1.2}.szg a:hover,.szg a:focus-visible{background:#1d3163}
+.szg svg{width:26px;height:26px;flex:none;fill:none;stroke:#14b8a6;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}@media(max-width:760px){.szg{grid-template-columns:1fr 1fr;gap:.6rem}.szg a{padding:.8rem .75rem;font-size:.93rem;gap:.55rem}.szg svg{width:24px;height:24px}}
+@media(max-width:760px){.nav nav:has(a[href="#schnellwahl"]){-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
