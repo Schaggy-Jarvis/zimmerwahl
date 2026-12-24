@@ -1,22 +1,25 @@
 ﻿Stadt;Zwei Nächte zu zweit, von (CHF);Zwei Nächte zu zweit, bis (CHF);Ausgangswert;Hinweis;Stand;Quelle
-Porto;150;210;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Warschau;150;210;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Prag;160;220;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Budapest;170;230;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Berlin;170;240;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Hamburg;180;250;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-München;180;260;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Wien;190;260;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Lissabon;210;290;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Madrid;210;290;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Luzern;240;340;Luzern Tourismus;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Amsterdam;250;350;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Mailand;250;350;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Barcelona;260;360;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Florenz;260;360;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-London;260;370;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Edinburgh;300;420;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Athen;310;430;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Rom;330;470;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Paris;330;470;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
-Venedig;360;500;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;23.12.2026;Zimmerwahl.ch
+Danzig;140;200;PKO Bank Polski, RevPAR 2025 (Danzig, Sopot, Gdynia);Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Porto;150;210;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Warschau;150;210;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Prag;160;220;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Budapest;170;230;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Berlin;170;240;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Hamburg;180;250;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+München;180;260;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Stockholm;180;260;Stockholm Business Region, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Wien;190;260;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Lissabon;210;290;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Madrid;210;290;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Kopenhagen;230;320;HVS, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Luzern;240;340;Luzern Tourismus;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Amsterdam;250;350;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Mailand;250;350;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Barcelona;260;360;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Florenz;260;360;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+London;260;370;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Edinburgh;300;420;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Athen;310;430;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Rom;330;470;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Paris;330;470;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
+Venedig;360;500;BNP Paribas Real Estate, RevPAR 2025;Eigene Schätzung, gerundet, Abweichung rund 30 %;24.12.2026;Zimmerwahl.ch
