@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
 Sitemap: https://zimmerwahl.ch/sitemap.xml
+Sitemap: https://zimmerwahl.ch/en/sitemap.xml
+Sitemap: https://zimmerwahl.ch/fr/sitemap.xml
+Sitemap: https://zimmerwahl.ch/es/sitemap.xml
+Sitemap: https://zimmerwahl.ch/it/sitemap.xml
