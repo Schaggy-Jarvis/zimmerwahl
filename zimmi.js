@@ -13,7 +13,7 @@
   // Nur eigene Seiten (https://zimmerwahl.ch/…) werden anklickbar, alles andere bleibt Text
   function show(e, t) {
     e.textContent = ""; var re = /https:\/\/zimmerwahl\.ch\/[A-Za-z0-9\/_#=%\-]*/g, i = 0, x;
-    while ((x = re.exec(t))) { e.appendChild(document.createTextNode(t.slice(i, x.index))); var a = document.createElement("a"); a.href = x[0]; a.textContent = decodeURIComponentSafe(x[0].replace("https://", "")); e.appendChild(a); i = x.index + x[0].length; }
+    while ((x = re.exec(t))) { e.appendChild(document.createTextNode(t.slice(i, x.index))); var a = document.createElement("a"); a.href = x[0]; a.textContent = decodeURIComponentSafe(x[0].replace("https://", "")); a.onclick = function () { if (this.hash && this.pathname === location.pathname) d.classList.remove("on"); }; e.appendChild(a); i = x.index + x[0].length; }
     e.appendChild(document.createTextNode(t.slice(i)));
   }
   function decodeURIComponentSafe(u) { try { return decodeURIComponent(u); } catch (_) { return u; } }
