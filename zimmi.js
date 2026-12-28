@@ -9,21 +9,23 @@
   d.innerHTML = '<button class="open" type="button"><img src="' + zgs + '" alt="" width="30" height="30">Frag Zimmi</button><div class="box"><div class="hd"><img src="' + zgs + '" alt="" width="40" height="40"><div><b>Zimmi</b> · KI-Reiseassistent<small>Zimmi ist ein KI-Assistent von Zimmerwahl (Christian Schagun, Luzern). Keine Beratung, keine Buchung.</small></div><span style="cursor:pointer" id="zx">✕</span></div><div class="msgs" id="zm"><div class="zm b">Grüezi! Ich bin Zimmi, ein KI-Assistent, kein Mensch. Ich helfe dir bei 26 Städten mit Vierteln, Sehenswertem, stillen Orten und einem Plan fürs Wochenende. Ich kann Fehler machen.</div></div><div class="chips"><span>Plane mir ein Wochenende</span><span>Welches Viertel für Erstbesucher?</span><span>Was sind stille Orte?</span><span>Wann reist man am besten?</span></div><div class="ft hin">Zimmi ist eine KI. Deine Frage wird zur Antwort an Cloudflare (USA) übermittelt, bei uns nicht gespeichert. Keine persönlichen Daten eingeben. Mehr: <a href="/datenschutz/#chat-zimmi" target="_blank" rel="noopener">Datenschutz</a>.</div><form id="zf"><input id="zi" maxlength="300" placeholder="Deine Frage …" autocomplete="off"><button>Senden</button></form><details class="ft"><summary>KI-Antworten können falsch sein und sind keine Beratung. ▾ Mehr</summary><div>Wir buchen nichts. Preise, Zeiten und Fahrpläne beim Anbieter prüfen. Bitte keine persönlichen Daten, Gesundheits- oder Buchungsdaten eingeben.</div></details><div class="ft" style="border-top:0;padding-top:0"><a href="/datenschutz/#chat-zimmi" target="_blank" rel="noopener">Datenschutz</a> · <a href="/impressum/" target="_blank" rel="noopener">Impressum</a></div></div>';
   document.body.appendChild(d);
   var m = d.querySelector("#zm"), inp = d.querySelector("#zi");
+  // Zählt nur, dass etwas geschah (ohne Cookies). Nie Frage, Antwort, Stadt oder Linkziel in den Namen aufnehmen.
+  function zaehl(n) { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: "zimmi-" + n, title: "Zimmi", event: true }); } catch (_) {} }
   function add(t, c) { var e = document.createElement("div"); e.className = "zm " + c; e.textContent = t; m.appendChild(e); m.scrollTop = 1e5; return e; }
   // Nur eigene Seiten (https://zimmerwahl.ch/…) werden anklickbar, alles andere bleibt Text
   function show(e, t) {
     e.textContent = ""; var re = /https:\/\/zimmerwahl\.ch\/[A-Za-z0-9\/_#=%\-]*/g, i = 0, x;
-    while ((x = re.exec(t))) { e.appendChild(document.createTextNode(t.slice(i, x.index))); var a = document.createElement("a"); a.href = x[0]; a.textContent = decodeURIComponentSafe(x[0].replace("https://", "")); a.onclick = function () { if (this.hash && this.pathname === location.pathname) d.classList.remove("on"); }; e.appendChild(a); i = x.index + x[0].length; }
+    while ((x = re.exec(t))) { e.appendChild(document.createTextNode(t.slice(i, x.index))); var a = document.createElement("a"); a.href = x[0]; a.textContent = decodeURIComponentSafe(x[0].replace("https://", "")); a.onclick = function () { zaehl("link-zimmerwahl"); if (this.hash && this.pathname === location.pathname) d.classList.remove("on"); }; e.appendChild(a); i = x.index + x[0].length; }
     e.appendChild(document.createTextNode(t.slice(i)));
   }
   function decodeURIComponentSafe(u) { try { return decodeURIComponent(u); } catch (_) { return u; } }
   function ask(q) {
-    if (busy || !q.trim()) return; busy = true; add(q, "u"); var w = add("Zimmi überlegt …", "b");
+    if (busy || !q.trim()) return; busy = true; zaehl("frage"); add(q, "u"); var w = add("Zimmi überlegt …", "b");
     fetch(EP, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ message: q, city: city, history: hist }) })
       .then(function (r) { return r.json(); }).then(function (j) { show(w, j.reply || "Dazu fällt Zimmi nichts ein."); m.scrollTop = w.offsetTop - m.offsetTop - 8; hist.push({ role: "user", content: q }, { role: "assistant", content: String(j.reply || "").slice(0, 500) }); hist = hist.slice(-6); })
       .catch(function () { w.textContent = "Zimmi ist gerade nicht erreichbar. Schau bitte direkt in die Abschnitte der Seite."; }).finally(function () { busy = false; });
   }
-  d.querySelector(".open").onclick = function () { d.classList.add("on"); inp.focus(); };
+  d.querySelector(".open").onclick = function () { d.classList.add("on"); inp.focus(); zaehl("oeffnen"); };
   d.querySelector("#zx").onclick = function () { d.classList.remove("on"); };
   d.querySelector("#zf").onsubmit = function (e) { e.preventDefault(); var q = inp.value; inp.value = ""; ask(q); };
   d.querySelectorAll(".chips span").forEach(function (c) { c.onclick = function () { ask(c.textContent); }; });
