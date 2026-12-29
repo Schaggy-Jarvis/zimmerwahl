@@ -8,7 +8,7 @@ function dat(i){var d=new Date(o.d.getTime());d.setDate(d.getDate()+i);return d}
 /* z.a: offen, aber nur einen Teil des Tages, das Ziel bleibt im Plan (3 = nur vormittags, nicht am Anreisetag). 0 = offen oder unbekannt, 1 = Ruhetag, sonst Text für dieses Datum */
 function zu(id,i){var s=S[id],r=s.ruhetag,d=dat(i),k=X.iso(d),a=0;(s.zu||[]).forEach(function(z){if(k>=z.von&&k<=z.bis)a=z.a&&(i||z.a!==3)?0:z.text});return a||(r&&r.tage.indexOf(W[d.getDay()])>=0&&!(r.bis&&k>r.bis)&&(r.offen||[]).indexOf(k)<0?1:0)}
 c.s.forEach(function(s){S[s.id]=s});
-var nd=Math.min(3,o.N+1),tage=c.d.slice(0,nd).map(function(x){return{v:x.v.slice(),o:x.o.slice(),t:x.t,b:x.b}}),da={};
+var nd=Math.min(3,o.N+1),tage=c.d.slice(0,nd).map(function(x){return{v:x.v.slice(),o:x.o.slice(),t:x.t,b:x.b,bi:x.bi}}),da={};
 tage.forEach(function(x){x.v.forEach(function(id){da[id]=1})});
 /* geschlossenes Ziel durch eine offene Idee ersetzen, zuerst vom selben Tag */
 tage.forEach(function(x,i){x.v.slice().forEach(function(id){var z=zu(id,i),d=dat(i);if(!z)return;
@@ -19,6 +19,8 @@ tage.forEach(function(x,i){x.v.slice().forEach(function(id){var z=zu(id,i),d=dat
  x.v[x.v.indexOf(id)]=n;if(x.o.indexOf(n)>=0)x.o[x.o.indexOf(n)]=id;else x.o.push(id);da[n]=1;delete da[id];x.neu=1;
  m(z===1?q.ersatz:q.ersatz_datum)});
  if(x.neu)x.t=x.v.map(function(id){return S[id].n}).join(" · ")});
+/* Foto weg, wenn das gezeigte Ziel an diesem Tag ersetzt ist */
+tage.forEach(function(x){if(x.bi&&x.v.indexOf(x.bi)<0)x.b=""});
 return{tage:tage,hin:hin,nd:nd}}
 function start(C,o){var s=document.createElement("script");s.src=C.js;s.onload=function(){var i=document.querySelector("#tp input[type=date]");i.value=o.X.iso(o.d);i.dispatchEvent(new Event("change"))};document.getElementById("plan").appendChild(s)}
 function daten(J){var j=document.createElement("script");j.type="application/json";j.id="tpdat";j.textContent=JSON.stringify(J);document.getElementById("plan").appendChild(j)}

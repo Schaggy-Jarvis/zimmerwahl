@@ -56,7 +56,7 @@ function zeig(fokus){K.forEach(function(k,i){k.querySelector("h3").firstChild.da
   var d=Q[i].querySelector("details");if(d&&offen===i)mehr=d.open;Q[i].hidden=offen!==i;Q[i].innerHTML=offen===i?auswahl(i):""});
  C.forEach(function(c){if(c.getAttribute("data-modus")==="e")c.hidden=!eigen;c.setAttribute("aria-pressed",c.getAttribute("data-modus")===modus)});
  if(fokus&&offen>=0){var f=Q[offen].querySelector('[data-id="'+fokus+'"]');if(f)f.focus({preventScroll:true})}}
-function sag(t){ST.textContent=t}
+function sag(t,w){ST.textContent=t;ST.classList.toggle("tp-ac",!!w)}
 /* Änderungen am Regenplan bleiben beim Regenplan; nochmals antippen stellt ihn zurück. Die eigene Auswahl bleibt unberührt. */
 function setze(m){if(m==="r"&&modus==="r")nass=null;modus=m;P=m==="r"?(nass?kopie(nass):regen()):kopie(m==="e"?eigen:V);sag(m==="e"?T.eigenda:(m==="r"?(nass?"":T.regenda):T.vorschlagda)+(eigen?" "+T.gemerkt:""));zeig()}
 R.addEventListener("click",function(e){var b=e.target.closest("button");if(!b&&!e.target.closest("a")&&e.target.closest(".tpd"))b=e.target.closest(".tpd").querySelector(".tp-e");if(!b||!R.contains(b))return;var i,id=b.getAttribute("data-id");
@@ -72,6 +72,6 @@ function kopiere(){var t=F(T.titel,{})+"\n\n"+P.map(function(p,i){var x=teile(p,
 if(DI)DI.addEventListener("change",function(){var a=DI.value.split("-");datum=DI.value?new Date(+a[0],+a[1]-1,+a[2],12):null;
  if(modus==="r"&&!nass)P=regen();zeig();
  if(datum&&iso(tagDatum(D.d.length-1))>D.bis){sag(T.zuweit);return}
- var n=0;P.forEach(function(p,i){p.forEach(function(id){if(zu(id,i))n++})});sag(!datum?"":n?F(n===1?T.problem:T.probleme,{n:n}):T.passt+(P.some(function(p){return p.some(function(id){return S[id].np})})?" "+T.programmsatz:""))});
+ var n=0;P.forEach(function(p,i){p.forEach(function(id){if(zu(id,i))n++})});sag(!datum?"":n?F(n===1?T.problem:T.probleme,{n:n}):T.passt+(P.some(function(p){return p.some(function(id){return S[id].np})})?" "+T.programmsatz:""),datum&&n)});
 V=D.d.map(function(t){return t.v});P=kopie(V);R.classList.add("js");var su=document.querySelector("#plan .sub");if(su)su.textContent=T.sub;zeig();
 })();
