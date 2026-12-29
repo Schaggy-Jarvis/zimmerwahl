@@ -109,7 +109,13 @@ function anr(slug,name,teile){var t=AT[LG]||AT.en,L=AB[LG]||"en-gb",G=AG[LG]||"e
 /* Kurzplan: eine Datei mit allen Kurzplan-Städten, die gewählte Stadt geht nicht an den Server */
 var KD=null;function kurz(o,notfall){var out=$("pl-out");o.out=out;function los(){window.zwKurzplan(JSON.parse(KD),o);out.classList.remove("pl-hide");out.scrollIntoView({behavior:"smooth"});var c=$("pl-chg");if(c)c.onclick=function(e){e.preventDefault();$("pl-form").scrollIntoView({behavior:"smooth"})};[].forEach.call(out.querySelectorAll("a[data-ev]"),function(a){a.addEventListener("click",function(){ev(a.getAttribute("data-ev"))})});ev("plan-"+o.slug)}
  if(KD&&window.zwKurzplan){los();return}
- fetch("/kurzplan-es.json?v=9cb0de9c").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){KD=x;var s=document.createElement("script");s.src="/kurzplan.js?v=f26758de";s.onload=los;s.onerror=notfall;document.head.appendChild(s)}).catch(notfall)}
+ fetch("/kurzplan-es.json?v=ecdf49cb").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){KD=x;var s=document.createElement("script");s.src="/kurzplan.js?v=39c4d94a";s.onload=los;s.onerror=notfall;document.head.appendChild(s)}).catch(notfall)}
+/* Eigene Städte: eine Datei mit allen Städten, die gewählte Stadt geht nicht an den Server. Ohne diese Datei erscheint der einfache Vorschlag. */
+var SD=null,SN=0;function stadt(o){var n=++SN,fertig=false;function los(){if(n!==SN||fertig)return;fertig=true;try{window.zwStadtplan(JSON.parse(SD),o);$("pl-tk").hidden=false}catch(e){fertig=false;alt()}}
+ function alt(){if(n!==SN||fertig)return;fertig=true;$("pl-ziel").innerHTML="";$("pl-tage").hidden=false;$("pl-regen").hidden=false}
+ function skript(){if(window.zwStadtplan){los();return}var s=document.createElement("script");s.src="/kurzplan.js?v=39c4d94a";s.onload=los;s.onerror=alt;document.head.appendChild(s)}
+ setTimeout(alt,6000);if(SD){skript();return}
+ fetch("/stadtplan-es.json?v=29139931").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){SD=x;skript()}).catch(alt)}
 function calc(){
  var raw=$("pl-city").value.normalize("NFKC").replace(/\s+/g," ").trim(), slug="", err=$("pl-err"); err.textContent="";
  if(!/^[\p{L}][\p{L}\p{M} .'’\-]{1,59}$/u.test(raw)){err.textContent=T.errCity;return}
@@ -140,11 +146,11 @@ if(wn)h+='<p class="pl-note"><b>'+T.W[c.wk]+'</b></p>'; for(var fd=new Date(d),f
  var xu=c.exp||EXP,xn=c.n,xt="";if(c.stay&&sy&&sy.e){xu=sy.e;xn=T.V[sy.v]||sy.v;if(sy.xl)xt=(T.NL&&T.NL[sy.xl])||sy.xl}
  var bk="";if(c.bk){bk='<span class="nw" style="white-space:normal"><a class="btn aff" href="'+bkl(c.bk)+'" rel="sponsored nofollow noopener" target="_blank">'+f(T.bk,c.n)+'</a> <span class="wb">'+T.wb+'</span></span> '}
  h+='<p><span class="nw" style="white-space:normal"><a class="btn aff" href="'+xp(xu,d,d2,A).replace(/&/g,"&amp;")+'" rel="sponsored nofollow noopener" target="_blank" data-ev="exp-'+slug+'">'+(xt||f(T.exp,xn))+'</a> <span class="wb">'+T.wb+'</span></span> '+bk+'<a class="btn" href="'+c.url+'">'+f(T.quart,c.n)+'</a></p><p class="pl-note">'+T.expn+'</p>'+((bk||(sy&&sy.bh))?'<p class="pl-note">'+T.bkn+'</p>':'')+'</div>';
- var nd=Math.min(3,N+1);
+ var nd=Math.min(3,N+1),tk='';h+='<div id="pl-tage" hidden>';
  for(var i=0;i<nd;i++){var a=c.acts[(K?c.tagK:c.tag)[i]]; var ph=c.ph[i%c.ph.length];
-  h+='<div class="pl-day"><figure class="pl-ph"><img src="'+ph.s+'" alt="'+c.n+'" loading="lazy" width="640" height="400"><figcaption>'+T.photo+': '+ph.u+' · <a href="'+ph.lu+'" rel="noopener" target="_blank">'+ph.l+'</a> · <a href="'+ph.c+'" rel="noopener" target="_blank">Wikimedia Commons</a> · '+T.crop+'</figcaption></figure><h3>'+T.day+' '+(i+1)+'</h3><p>'+c.tage[i]+'</p><p><b>'+T.fit+' '+a.t+'</b> – '+a.x+'</p><p class="pl-links">'+(a.off?link(a.off,T.off,"",slug)+' ':'')+(a.gyg?link(a.gyg,T.gyg,"gyg",slug)+' ':'')+link(a.via,T.via,"via",slug)+'</p>'+(K&&/fado/i.test(a.t)?'<p class="pl-note">'+T.fado+'</p>':'')+'</div>';}
+  h+='<div class="pl-day"><figure class="pl-ph"><img src="'+ph.s+'" alt="'+c.n+'" loading="lazy" width="640" height="400"><figcaption>'+T.photo+': '+ph.u+' · <a href="'+ph.lu+'" rel="noopener" target="_blank">'+ph.l+'</a> · <a href="'+ph.c+'" rel="noopener" target="_blank">Wikimedia Commons</a> · '+T.crop+'</figcaption></figure><h3>'+T.day+' '+(i+1)+'</h3><p>'+c.tage[i]+'</p><p><b>'+T.fit+' '+a.t+'</b> – '+a.x+'</p><p class="pl-links">'+(a.off?link(a.off,T.off,"",slug)+' ':'')+(a.gyg?link(a.gyg,T.gyg,"gyg",slug)+' ':'')+link(a.via,T.via,"via",slug)+'</p>'+(K&&/fado/i.test(a.t)?'<p class="pl-note">'+T.fado+'</p>':'')+'</div>';tk+='<p style="margin:.9rem 0 0"><b>'+a.t+'</b> – '+a.x+'</p><p class="pl-links">'+(a.off?link(a.off,T.off,"",slug)+' ':'')+(a.gyg?link(a.gyg,T.gyg,"gyg",slug)+' ':'')+link(a.via,T.via,"via",slug)+'</p>'+(K&&/fado/i.test(a.t)?'<p class="pl-note">'+T.fado+'</p>':'');}h+='</div><div id="pl-ziel"></div><div id="pl-tk" class="pl-card" hidden><h3 style="margin:0">Entradas y visitas</h3>'+tk+'</div>';
  var tg=K?c.tagK:c.tag, ri=K?c.regenK:c.regen, rd=1; if(wn&&c.wr!=null)ri=c.wr; rd=0;for(var q=0;q<nd;q++){if(tg[q]===ri) rd=q+1} var rx=c.rx&&(!c.rx.w||wn)?c.rx:null;
- h+='<div class="pl-card">'+(rx?f(rx.s?T.rainx.replace(/2[0-9][^);]*2026/,rx.s):T.rainx,rx.t,rx.n)+' '+link(rx.u,T.off,"",slug):f(rd?T.rainf:T.rainf.replace(/\s*\([^)]*\)/,""),c.acts[ri].t,rd))+'</div>';
+ h+='<div class="pl-card" id="pl-regen" hidden>'+(rx?f(rx.s?T.rainx.replace(/2[0-9][^);]*2026/,rx.s):T.rainx,rx.t,rx.n)+' '+link(rx.u,T.off,"",slug):f(rd?T.rainf:T.rainf.replace(/\s*\([^)]*\)/,""),c.acts[ri].t,rd))+'</div>';
  if(N>=2&&c.ausf&&c.ausf.length) h+='<div class="pl-card"><p style="margin:0">'+f(T.ausf,c.ausf.join(', '))+' <a class="inl" href="'+c.url+'#umgebung">'+T.ausfl+'</a></p></div>';
 /*anr*/ h+=anr(slug,c.n);
 /*/anr*/ if(K) h+='<p class="pl-note">'+(c.tr?T.kidasT:T.kidas)+' '+T.kid+'</p>';
@@ -152,7 +158,7 @@ if(wn)h+='<p class="pl-note"><b>'+T.W[c.wk]+'</b></p>'; for(var fd=new Date(d),f
  var o=$("pl-out"); o.innerHTML=h; o.classList.remove("pl-hide");
  var chg=$("pl-chg"); if(chg) chg.onclick=function(e){e.preventDefault();$("pl-form").scrollIntoView({behavior:"smooth"})};
  var ls=o.querySelectorAll("a[data-ev]"); for(var j=0;j<ls.length;j++) ls[j].addEventListener("click",function(){ev(this.getAttribute("data-ev"))});
- ev("plan-"+slug); o.scrollIntoView({behavior:"smooth"});
+ stadt({slug:slug,d:d,N:N,ziel:$("pl-ziel"),esc:function(x){return String(x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})},X:{iso:iso}});ev("plan-"+slug); o.scrollIntoView({behavior:"smooth"});
 }
 $("pl-k").addEventListener("change",function(){var n=+this.value,h="";for(var i=0;i<n;i++){h+='<label style="font-size:.85rem">'+f(T.kidn,i+1)+' <select id="pl-age'+i+'">'+[2,3,4,5,6,7,8,9,10,11].map(function(a){return'<option value="'+a+'"'+(a==6?" selected":"")+'>'+a+'</option>'}).join("")+'</select></label>'}$("pl-ages").innerHTML=h;$("pl-agew").hidden=!(n>0)});$("pl-go").addEventListener("click",calc);
 })();

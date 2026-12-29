@@ -36,7 +36,7 @@ function regen(){var b={},p=D.d.map(function(t,i){var l=[];t.v.concat(t.o).forEa
    for(j=0;j<p.length;j++)if(j!==i)for(k=p[j].length-1;k>=0;k--){id=p[j][k];if(!geht(id,i))continue;var r=p[j].filter(function(x){return x!==id});if(luecke(p[i].concat(id),i)+luecke(r,j)<g+luecke(p[j],j)){p[i].push(id);p[j]=r;return true}}}
   return false}
  for(var n=0;n<20&&besser();n++);return p}
-function name(i){var d=tagDatum(i);return F(T.tag,{n:i+1})+(d?", "+T.tage[W[d.getDay()]]+", "+F(T.datum,{t:d.getDate(),m:d.getMonth()+1,mn:T.monate[d.getMonth()]}):"")}
+function name(i){var d=tagDatum(i);return F(T.tag,{n:i+1})+(d?", "+T.tage[W[d.getDay()]]+", "+F(T.datum,{t:d.getDate()===1&&T.erster||d.getDate(),m:d.getMonth()+1,mn:T.monate[d.getMonth()]}):"")}
 function zeile(id,i){var z=zu(id,i);return"<li>"+E(S[id].n)+(z?'<span class="tp-w">'+E(z)+"</span>":"")+(S[id].np?'<span class="tp-np">'+E(T.programm)+"</span>":"")+"</li>"}
 function vorschau(i){var x=teile(P[i],i),h="",frei=function(k){return k===2&&T.abend?'<p class="tp-l"><a href="#restaurants">'+E(T.abend)+"</a></p>":'<p class="tp-l">'+E(k===0&&i===0?T.anreise:T.frei)+"</p>"};
  if(x.g.length)h+="<dt>"+E(T.ganz)+"</dt><dd><ul>"+x.g.map(function(a){return zeile(a,i)}).join("")+"</ul></dd>";
