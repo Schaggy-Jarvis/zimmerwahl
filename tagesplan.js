@@ -8,11 +8,12 @@ function E(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;",
 function F(s,a){return s.replace(/\{(\w+)\}/g,function(m,k){return a[k]})}
 function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 function tagDatum(i){if(!datum)return null;var d=new Date(datum.getTime());d.setDate(d.getDate()+i);return d}
-/* gleiche Regel wie einteilen() in tagesplan.py */
+/* gleiche Regel wie einteilen() in tagesplan.py; im Regenplan zuerst in den leeren Halbtag */
 function teile(ids,d){var o=[d===0?3:0,0,0],r=[[],[],[]],g=[];
  ids.forEach(function(id){var s=S[id],w=G[s.dauer],z=s.zeit.map(function(x){return SL.indexOf(x)}),k=-1,t=tagDatum(d);if(t&&((s.sp||[]).indexOf(W[t.getDay()])>=0||auf(id,d)===2))z=z.filter(function(x){return x>0});
   if(s.dauer==="ganz"){g.push(id);o[0]+=3;o[1]+=3;return}
-  for(var i=0;i<z.length;i++)if(o[z[i]]+w<=3){k=z[i];break}
+  if(modus==="r")z.forEach(function(x){if(k<0&&x<2&&!r[x].length&&o[x]+w<=3)k=x});
+  if(k<0)for(var i=0;i<z.length;i++)if(o[z[i]]+w<=3){k=z[i];break}
   if(k<0)k=z.reduce(function(a,b){return o[b]<o[a]?b:a});
   o[k]+=w;r[k].push(id)});
  return{r:r,g:g,viel:o[0]>3&&d>0||o[0]>6||o[1]>3||o[2]>3||(g.length&&d===0)}}
@@ -25,7 +26,16 @@ function kopie(p){return p.map(function(x){return x.slice()})}
 /* 1 = öffnet nur später, 2 = erst gegen Mittag, 0 = keine solche Ausnahme */
 function auf(id,i){var d=tagDatum(i),t=d&&iso(d),a=0;(d&&S[id].zu||[]).forEach(function(z){if(t>=z.von&&t<=z.bis)a=z.a||0});return a}
 function trocken(id,i){var r=S[id].ro,d=tagDatum(i);return r&&d&&(r.indexOf(W[d.getDay()])>=0||r.indexOf(iso(d))>=0)}
-function regen(){var benutzt={};return D.d.map(function(t,i){var l=[];t.v.concat(t.o).forEach(function(id){if(!S[id].drinnen||S[id].np||benutzt[id]||zu(id,i)&&!auf(id,i)||trocken(id,i))return;var n=l.concat(id);if(teile(n,i).viel)return;l=n;benutzt[id]=1});return l})}
+/* zuerst die Ziele des Tages, dann Lücken füllen: freie Ziele anderer Tage, sonst eines verschieben */
+function geht(id,i){return S[id].drinnen&&!S[id].np&&(!zu(id,i)||auf(id,i))&&!trocken(id,i)}
+function luecke(l,i){var x=teile(l,i);return x.viel?99:x.g.length?0:(i&&!x.r[0].length?1:0)+(x.r[1].length?0:1)+(l.length?0:3)}
+function regen(){var b={},p=D.d.map(function(t,i){var l=[];t.v.concat(t.o).forEach(function(id){if(b[id]||!geht(id,i))return;var n=l.concat(id);if(teile(n,i).viel)return;l=n;b[id]=1});return l});
+ function besser(){var i,j,k,id,f=D.s.map(function(s){return s.id}).filter(function(id){return!b[id]});
+  for(i=0;i<p.length;i++){var g=luecke(p[i],i);if(!g)continue;
+   for(k=0;k<f.length;k++)if(geht(f[k],i)&&luecke(p[i].concat(f[k]),i)<g){p[i].push(f[k]);b[f[k]]=1;return true}
+   for(j=0;j<p.length;j++)if(j!==i)for(k=p[j].length-1;k>=0;k--){id=p[j][k];if(!geht(id,i))continue;var r=p[j].filter(function(x){return x!==id});if(luecke(p[i].concat(id),i)+luecke(r,j)<g+luecke(p[j],j)){p[i].push(id);p[j]=r;return true}}}
+  return false}
+ for(var n=0;n<20&&besser();n++);return p}
 function name(i){var d=tagDatum(i);return F(T.tag,{n:i+1})+(d?", "+T.tage[W[d.getDay()]]+", "+F(T.datum,{t:d.getDate(),m:d.getMonth()+1,mn:T.monate[d.getMonth()]}):"")}
 function zeile(id,i){var z=zu(id,i);return"<li>"+E(S[id].n)+(z?'<span class="tp-w">'+E(z)+"</span>":"")+(S[id].np?'<span class="tp-np">'+E(T.programm)+"</span>":"")+"</li>"}
 function vorschau(i){var x=teile(P[i],i),h="",frei=function(k){return k===2&&T.abend?'<p class="tp-l"><a href="#restaurants">'+E(T.abend)+"</a></p>":'<p class="tp-l">'+E(k===0&&i===0?T.anreise:T.frei)+"</p>"};
