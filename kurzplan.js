@@ -3,14 +3,16 @@ window.zwKurzplan=function(C,o){
 var X=o.X,c=C.staedte[o.slug],E=o.esc,W=["so","mo","di","mi","do","fr","sa"],t=C.t,q=C.k,S={},hin=[];
 function F(s,a){return s.replace(/\{(\w+)\}/g,function(m,k){return k in a?a[k]:m})}
 function dat(i){var d=new Date(o.d.getTime());d.setDate(d.getDate()+i);return d}
-/* 0 = offen oder unbekannt, 1 = Ruhetag, sonst Text für dieses Datum */
-function zu(id,i){var s=S[id],r=s.ruhetag,d=dat(i),k=X.iso(d),a=0;(s.zu||[]).forEach(function(z){if(k>=z.von&&k<=z.bis)a=z.text});return a||(r&&r.tage.indexOf(W[d.getDay()])>=0&&(r.offen||[]).indexOf(k)<0?1:0)}
+/* z.a: offen, aber nur einen Teil des Tages, das Ziel bleibt im Plan (3 = nur vormittags, nicht am Anreisetag). 0 = offen oder unbekannt, 1 = Ruhetag, sonst Text für dieses Datum */
+function zu(id,i){var s=S[id],r=s.ruhetag,d=dat(i),k=X.iso(d),a=0;(s.zu||[]).forEach(function(z){if(k>=z.von&&k<=z.bis)a=z.a&&(i||z.a!==3)?0:z.text});return a||(r&&r.tage.indexOf(W[d.getDay()])>=0&&(r.offen||[]).indexOf(k)<0?1:0)}
 c.s.forEach(function(s){S[s.id]=s});
 var nd=Math.min(3,o.N+1),tage=c.d.slice(0,nd).map(function(x){return{v:x.v.slice(),o:x.o.slice(),t:x.t}}),da={};
 tage.forEach(function(x){x.v.forEach(function(id){da[id]=1})});
 /* geschlossenes Ziel durch eine offene Idee ersetzen, zuerst vom selben Tag */
 tage.forEach(function(x,i){x.v.slice().forEach(function(id){var z=zu(id,i),d=dat(i);if(!z)return;
  var n=x.o.concat(c.s.map(function(y){return y.id})).filter(function(y){return!da[y]&&!zu(y,i)})[0],m=function(s){hin.push(F(s,{x:S[id].n,tag:t.tage[W[d.getDay()]],text:z,datum:F(t.datum,{t:d.getDate(),m:d.getMonth()+1,mn:t.monate[d.getMonth()]}),y:n?S[n].n:""}).replace(" il domenica"," la domenica"))};
+ /* einziges Ziel des Tages zu und keine freie Idee: ein offenes Ziel von einem anderen Tag holen */
+ if(!n&&x.v.length<2)tage.some(function(y,j){if(j===i||y.v.length<2)return false;return y.v.some(function(a,p){if(zu(a,i)||S[a].dauer==="ganz"||!y.v.some(function(b){return b!==a&&!zu(b,j)}))return false;y.v.splice(p,1);y.o.push(a);y.t=y.v.map(function(b){return S[b].n}).join(" · ");delete da[a];n=a;return true})});
  if(!n){if(x.v.length>1){x.v.splice(x.v.indexOf(id),1);x.o.push(id);delete da[id];x.neu=1;m(z===1?q.weg:q.weg_datum)}return}
  x.v[x.v.indexOf(id)]=n;if(x.o.indexOf(n)>=0)x.o[x.o.indexOf(n)]=id;else x.o.push(id);da[n]=1;delete da[id];x.neu=1;
  m(z===1?q.ersatz:q.ersatz_datum)});

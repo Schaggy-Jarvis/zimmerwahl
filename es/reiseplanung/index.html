@@ -109,7 +109,7 @@ function anr(slug,name,teile){var t=AT[LG]||AT.en,L=AB[LG]||"en-gb",G=AG[LG]||"e
 /* Kurzplan: eine Datei mit allen Kurzplan-Städten, die gewählte Stadt geht nicht an den Server */
 var KD=null;function kurz(o,notfall){var out=$("pl-out");o.out=out;function los(){window.zwKurzplan(JSON.parse(KD),o);out.classList.remove("pl-hide");out.scrollIntoView({behavior:"smooth"});var c=$("pl-chg");if(c)c.onclick=function(e){e.preventDefault();$("pl-form").scrollIntoView({behavior:"smooth"})};[].forEach.call(out.querySelectorAll("a[data-ev]"),function(a){a.addEventListener("click",function(){ev(a.getAttribute("data-ev"))})});ev("plan-"+o.slug)}
  if(KD&&window.zwKurzplan){los();return}
- fetch("/kurzplan-es.json?v=aae7cc55").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){KD=x;var s=document.createElement("script");s.src="/kurzplan.js?v=854fc5ea";s.onload=los;s.onerror=notfall;document.head.appendChild(s)}).catch(notfall)}
+ fetch("/kurzplan-es.json?v=b2cc5d33").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){KD=x;var s=document.createElement("script");s.src="/kurzplan.js?v=f26758de";s.onload=los;s.onerror=notfall;document.head.appendChild(s)}).catch(notfall)}
 function calc(){
  var raw=$("pl-city").value.normalize("NFKC").replace(/\s+/g," ").trim(), slug="", err=$("pl-err"); err.textContent="";
  if(!/^[\p{L}][\p{L}\p{M} .'’\-]{1,59}$/u.test(raw)){err.textContent=T.errCity;return}
