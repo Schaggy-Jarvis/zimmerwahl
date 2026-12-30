@@ -43,7 +43,7 @@ var h='<div class="pl-card">'+o.kopf+'<p class="pl-note" style="margin:.8rem 0 0
 h+='<div id="plan"><div class="kicker" style="color:var(--terra)">'+E(q.kicker)+'</div><h2 class="sec-h">'+E(J.t.titel)+'</h2><p class="sub">'+E(t.sub)+'</p><p class="pl-note">'+E(C.kurz)+"</p>"+hinweise(p.hin,E)+kasten(C,E,t,q,p)+"</div>";
 if(c.viertel.length)h+='<div class="pl-card"><h3>'+E(q.viertel)+"</h3><ul>"+c.viertel.map(function(v){return"<li><b>"+E(v.n)+":</b> "+E(v.x)+"</li>"}).join("")+'</ul><p class="pl-note">'+c.vq+"</p></div>";
 h+='<div class="pl-card"><h3>'+E(q.anreise)+"</h3><p>"+E(c.an)+"</p>"+(c.anq?'<p class="pl-note">'+c.anq+"</p>":"")+"</div>";
-h+='<div class="pl-card" id="kp-w"><p style="margin:0 0 .8rem"><b>'+E(q.partner)+'</b> <span class="wb">'+T.wb+'</span></p><div class="rg r4">'+K+'</div><p class="rlaw">'+T.law+"</p></div>";
+h+='<div class="pl-card" id="kp-w"><p style="margin:0 0 .8rem"><b>'+E(e.gyg||e.via||f.gyg||f.via||Z("flughafentransfer").gyg?q.partner:q.partner0)+'</b> <span class="wb">'+T.wb+'</span></p><div class="rg r4">'+K+'</div><p class="rlaw">'+T.law+"</p></div>";
 h+='<p class="pl-note">'+o.disc+"</p>";
 o.out.innerHTML=h;
 daten(J);start(C,o)};
