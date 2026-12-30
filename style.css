@@ -182,3 +182,18 @@ u{text-decoration:none;font-weight:700}
 @media(max-width:760px){.rsf{flex-wrap:nowrap;overflow-x:auto;margin-right:-1.2rem;padding:.2rem 1.2rem .5rem 0;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.rsf button{flex:none}}
 .rsn a,.rlaw a{color:inherit}.szg.z5{grid-template-columns:repeat(5,1fr)}@media(min-width:761px) and (max-width:1000px){.szg.z5{grid-template-columns:repeat(6,1fr)}.szg.z5 a{grid-column:span 2}.szg.z5 a:nth-child(-n+2){grid-column:span 3}}@media(max-width:760px){.szg.z5{grid-template-columns:1fr 1fr}.szg.z5 a:first-child{grid-column:1/-1}}
 /* /restaurants */
+
+/* QK 30.12.2026, Befund C3: feste Leisten am Handy kleiner. Beim Rollen bleibt nur die Menüzeile stehen, Logo und Sprachwahl rollen weg. Der Zimmi-Knopf sitzt in der Partnerleiste statt über dem Text. */
+@media(max-width:760px){
+body .nav{top:-60px}
+body .sticky{padding:.3rem .6rem!important}
+body:has(#zb) .sticky{padding-right:66px!important}
+body .sticky .btn{font-size:.74rem;padding:.3rem .3rem!important}
+body:has(.sticky.show) #zb:not(.on){bottom:.25rem!important;right:.45rem!important}
+}
+@media(max-width:350px){body .nav{top:-93px}}
+.qk-b{font:inherit;font-weight:700;border:1px solid #101c3d;background:#fff;color:#101c3d;border-radius:999px;padding:.45rem .9rem;margin:.3rem .2rem 0 0;min-height:44px;cursor:pointer}
+/* QK 30.12.2026, Befund C5: Stadtwahl im ersten Bildschirm der Startseite */
+.hero .hs{margin:.2rem 0 1rem;max-width:26rem}
+.hero .hs label{display:block;color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.04em;margin-bottom:.3rem}
+.hero .hs select{width:100%;font:inherit;font-size:1.05rem;padding:.75rem .9rem;border-radius:12px;border:0;background:#fff;color:#101c3d;min-height:48px}
