@@ -197,3 +197,77 @@ body:has(.sticky.show) #zb:not(.on){bottom:.25rem!important;right:.45rem!importa
 .hero .hs{margin:.2rem 0 1rem;max-width:26rem}
 .hero .hs label{display:block;color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.04em;margin-bottom:.3rem}
 .hero .hs select{width:100%;font:inherit;font-size:1.05rem;padding:.75rem .9rem;border-radius:12px;border:0;background:#fff;color:#101c3d;min-height:48px}
+
+/* QK 30.12.2026, Befund C2: Stadtseiten am Handy kürzer (nur Abstände und Anordnung, kein Inhalt entfällt) */
+@media(max-width:760px){
+body:has(#viertel) section{padding-top:1.7rem;padding-bottom:1.7rem}
+body:has(#viertel) .sec-h{font-size:1.4rem;line-height:1.22;margin-bottom:.3rem}
+body:has(#viertel) .sub{font-size:.95rem;line-height:1.5;margin-bottom:.9rem}
+body .quartier{margin-bottom:.9rem}
+body .quartier .qimg,body .quartier .qimg img{height:150px;max-height:150px;min-height:0}
+body .quartier .qcr{font-size:.6rem;line-height:1.35}
+body .quartier .b{padding:.85rem 1rem 1rem}
+body .quartier h3{font-size:1.2rem;line-height:1.25;margin:.35rem 0 .2rem}
+body .quartier .b>p{font-size:.95rem;line-height:1.45;margin:.1rem 0 .4rem}
+body .quartier .tag{margin:0 .3rem .3rem 0}
+body .quartier .pc{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.3rem 0 .5rem}
+body .quartier .pc>div{padding:.5rem .6rem;font-size:.86rem;line-height:1.4;margin:0}
+body .quartier .pc b{font-size:.62rem;letter-spacing:0;line-height:1.35}
+body .quartier .meter{display:flex;flex-wrap:wrap;gap:.05rem .9rem;margin:.2rem 0 .4rem;font-size:.8rem;line-height:1.5}
+body .quartier .meter span{margin:0;padding:0}
+body .quartier .hz summary{padding:.45rem 1rem;font-size:.92rem;line-height:1.3;min-height:44px}
+body .quartier .hotels{padding:.6rem .8rem;margin-top:.5rem}
+body .quartier .hotels h4{margin:.1rem 0 .3rem;font-size:.95rem}
+body .quartier .hotels li{padding:.5rem 0}
+body .quartier .hotels li small{line-height:1.4}
+body .quartier .hbt{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.4rem}
+body .quartier .hbt .btn{margin:0;padding:.4rem .4rem;font-size:.8rem;line-height:1.25;min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+body .quartier .hbt .btn:only-child{grid-column:1/-1}
+body .quartier .bkp{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;align-items:stretch;margin:.6rem 0 0}
+body .quartier .bkp>*{grid-column:1/-1}
+body .quartier .bkp .btn{grid-column:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.86rem;line-height:1.25;padding:.5rem .6rem;min-height:58px;margin:0;text-align:center;border-radius:20px}
+body .quartier .bkp .btn:only-of-type{grid-column:1/-1}
+body .quartier .bkp br{display:none}
+body .quartier .bkp .wb{margin:.1rem 0 0}
+body:has(#viertel) .acts{gap:.7rem}
+body .act{padding:0}
+body .act .img{height:12px;min-height:0}
+body .act .b{padding:.8rem 1rem}
+body .act h3{font-size:1.08rem;margin:0 0 .2rem}
+body .act p{font-size:.92rem;line-height:1.45;margin:0 0 .35rem}
+body:has(#viertel) .tp-c{margin-bottom:.4rem}
+body:has(#viertel) .rsg{margin-bottom:.6rem}
+body:has(#viertel) .rsf{margin-bottom:.7rem}
+body .know{gap:.6rem}
+body .know article{padding:.85rem 1rem}
+body .know h3{font-size:1.05rem;margin:0 0 .2rem}
+body .know p{font-size:.93rem;line-height:1.48;margin:0 0 .3rem}
+body #auch .cards,body:has(#viertel) #so .cards{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+body #auch .card .img{height:110px}
+body #auch .card .b,body:has(#viertel) #so .card{padding:.75rem .8rem}
+body #auch .card p,body:has(#viertel) #so .card p{font-size:.86rem;line-height:1.4;margin:.2rem 0 0}
+body:has(#viertel) #so .card h3,body #auch .card h3{font-size:1rem;line-height:1.25;margin:.2rem 0}
+body:has(#viertel) #so .num{width:28px;height:28px;font-size:.9rem;line-height:28px;margin:0 0 .3rem}
+body:has(#viertel) .acts figure img{aspect-ratio:3/2!important;max-width:100%!important}
+body:has(#viertel) .acts figure figcaption{font-size:.75rem;line-height:1.4}
+body:has(#viertel) .tpd>img{height:140px;aspect-ratio:auto;object-fit:cover}
+body:has(#viertel) .trust{padding:1rem 1.1rem;gap:.7rem}
+body:has(#viertel) .trust h4{margin:0 0 .15rem}
+body:has(#viertel) .trust p{font-size:.86rem;line-height:1.45;margin:0}
+body:has(#viertel) .rk{padding:1rem 1.1rem}
+body:has(#viertel) .rk p{margin-bottom:.5rem;line-height:1.45}
+body:has(#viertel) .rk .rl{margin-bottom:.35rem}
+body:has(#viertel) .rg{gap:.7rem}
+body:has(#viertel) .verdict{padding:1.1rem 1.2rem}
+body:has(#viertel) .verdict p{font-size:1.15rem!important;line-height:1.45}
+body:has(#viertel) .rsn,body:has(#viertel) .rlaw{font-size:.8rem;line-height:1.45}
+body:has(#viertel) footer{padding-top:1.5rem;padding-bottom:4.5rem}
+.know.kl h3{margin:0}
+.know.kl h3 button{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:.8rem;width:100%;min-height:44px;cursor:pointer;font:inherit;color:inherit}
+.know.kl h3 button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.know.kl h3 button::after{content:"";width:.5rem;height:.5rem;border-right:3px solid var(--terra);border-bottom:3px solid var(--terra);transform:rotate(45deg);flex:none;margin-right:.2rem}
+.know.kl h3 button[aria-expanded=true]::after{transform:rotate(-135deg)}
+.know.kl article{padding:.35rem 1rem}
+.know.kl article.zu>:not(h3){display:none}
+}
+@media(max-width:350px){body .quartier .bkp,body .quartier .hbt,body .quartier .pc{grid-template-columns:1fr}}

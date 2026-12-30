@@ -8,3 +8,15 @@ function h(){var e=location.hash.length>1&&d.getElementById(decodeURIComponent(l
 addEventListener("hashchange",h);h();
 var p=d.getElementById("plan"),s=d.querySelector(".sticky");
 if(p&&s&&"IntersectionObserver"in window)new IntersectionObserver(function(x){s.style.display=x[0].isIntersecting?"none":""},{rootMargin:"-30% 0px -30% 0px"}).observe(p)})();
+
+/* Stadtseite am Handy: Wissen und stille Orte zum Aufklappen, der erste Punkt ist offen (QK 30.12.2026) */
+(function(){
+if(!window.matchMedia||!matchMedia('(max-width:760px)').matches||!document.getElementById('viertel'))return;
+document.querySelectorAll('#wissen .know,#geheimtipps .know').forEach(function(k){
+var a=k.querySelectorAll('article');if(a.length<3)return;
+k.classList.add('kl');
+a.forEach(function(x,i){var h=x.querySelector('h3');if(!h)return;var b=document.createElement('button');b.type='button';
+while(h.firstChild)b.appendChild(h.firstChild);h.appendChild(b);
+function s(o){x.classList.toggle('zu',!o);b.setAttribute('aria-expanded',o?'true':'false')}
+s(i===0||(x.id&&'#'+x.id===location.hash));b.addEventListener('click',function(){s(x.classList.contains('zu'))})})});
+})();
