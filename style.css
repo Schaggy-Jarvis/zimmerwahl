@@ -271,3 +271,10 @@ body:has(#viertel) footer{padding-top:1.5rem;padding-bottom:4.5rem}
 .know.kl article.zu>:not(h3){display:none}
 }
 @media(max-width:350px){body .quartier .bkp,body .quartier .hbt,body .quartier .pc{grid-template-columns:1fr}}
+
+/*w93*/:root{--terra:#ae432e}.badge.orange{background:#b45309}.badge.gruen{background:#1f7a45}.badge.rot{background:#c23b3b}.meter i{color:#0f766e}.fact small{color:#5f6c76}.hs{color:#7a6000}#nachschlagen .kicker{color:#0f766e}
+/*w93b*/.verdict h2.vh{margin:0 0 .4rem;color:var(--gold);font-size:1rem;letter-spacing:.1em;text-transform:uppercase;font-family:Arial,Calibri,Helvetica,sans-serif}
+.qcr,.quartier.band .qimg .qcr{font-size:.74rem}
+footer a{display:inline-block;padding:.35rem 0}
+.nav button:focus-visible,.nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:760px){.ks-t table.tage-w{table-layout:auto;font-size:.8rem}.ks-t table.tage-w thead{display:table-header-group}.ks-t table.tage-w tr{display:table-row}.ks-t table.tage-w td,.ks-t table.tage-w th{display:table-cell;padding:.45rem .3rem;border-bottom:1px solid #e6dfd3;overflow-wrap:break-word;hyphens:auto}.ks-t table.tage-w td:before{display:none}.ks-t table.tage-w td:first-child{font-size:.82rem}}

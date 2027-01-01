@@ -39,7 +39,7 @@ if(e.gyg||e.via)K+=A.kt("",T.ehs,A.r(e,"erlebnis"),satz(e));
 if(f.gyg||f.via)K+=A.kt("",E(q.essen),A.r(f,"kulinarik"),satz(f));
 if(c.flug)K+=A.kt(" bk",T.fh.replace("{n}",E(c.n)),A.b(A.bu("flights","","flug"),T.fb,"bk-flug"),T.one,T.ang);
 if(Z("flughafentransfer").gyg)K+=A.kt("",T.th,A.r({gyg:[Z("flughafentransfer").gyg,T.tg]},"taxi"),T.one);
-var h='<div class="pl-card">'+o.kopf+'<p class="pl-note" style="margin:.8rem 0 0"><b>'+E(c.seite?C.hinweis_s:C.hinweis)+"</b></p>"+(c.seite?'<p style="margin:.6rem 0 0"><a class="inl" href="'+E(c.seite)+'">'+E(F(C.seite_l,{n:c.n}))+" ›</a></p>":"")+(o.fest||"")+"</div>";
+var h='<div class="pl-card">'+o.kopf+'<p class="pl-note" style="margin:.8rem 0 0"><b>'+E(c.seite?C.hinweis_s:C.hinweis)+"</b></p>"+(c.seite?'<p style="margin:.6rem 0 0"><a class="inl" href="'+E(c.seite)+'">'+E(F(C.seite_l,{n:c.n}))+" ›</a></p>":"")+(C.hw?'<p style="margin:.8rem 0 0" id="kp-hw">'+E(F(c.hw?C.hw.wert:C.hw.kein,{w:c.hw,n:c.n}))+(c.hw?' <a class="inl" href="/hotel-index/" hreflang="de">'+E(C.hw.mehr)+"</a>":"")+"</p>":"")+(o.fest||"")+"</div>";
 h+='<div id="plan"><div class="kicker" style="color:var(--terra)">'+E(q.kicker)+'</div><h2 class="sec-h">'+E(J.t.titel)+'</h2><p class="sub">'+E(t.sub)+'</p><p class="pl-note">'+E(C.kurz)+"</p>"+hinweise(p.hin,E)+kasten(C,E,t,q,p)+"</div>";
 if(c.viertel.length)h+='<div class="pl-card"><h3>'+E(q.viertel)+"</h3><ul>"+c.viertel.map(function(v){return"<li><b>"+E(v.n)+":</b> "+E(v.x)+"</li>"}).join("")+'</ul><p class="pl-note">'+c.vq+"</p></div>";
 h+='<div class="pl-card"><h3>'+E(q.anreise)+"</h3><p>"+E(c.an)+"</p>"+(c.anq?'<p class="pl-note">'+c.anq+"</p>":"")+"</div>";
